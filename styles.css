@@ -215,6 +215,23 @@ a {
   margin-bottom: 0.5rem;
 }
 
+.about-section {
+  padding-top: 0.5rem;
+  padding-bottom: 3.5rem;
+  max-width: 960px;
+}
+
+.about-section h2 {
+  margin: 0 0 0.85rem;
+  font-size: 1.35rem;
+}
+
+.about-section p {
+  margin: 0;
+  max-width: 48rem;
+  color: #e5e7eb;
+}
+
 .lead {
   margin-top: 0;
   margin-bottom: 1.8rem;
@@ -306,6 +323,51 @@ a {
 
 .place h2 {
   margin-bottom: 0.3rem;
+}
+
+.research-section {
+  margin-bottom: 2.75rem;
+}
+
+.research-section > h2 {
+  margin: 0 0 1rem;
+  font-size: 1.35rem;
+}
+
+.work-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.work-item {
+  padding: 1.25rem 0 1.5rem;
+  border-bottom: 1px solid rgba(249, 250, 251, 0.12);
+}
+
+.work-item:last-child {
+  border-bottom: none;
+}
+
+.work-meta {
+  margin: 0 0 0.35rem;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #93c5fd;
+}
+
+.work-item h2,
+.work-item h3 {
+  margin: 0 0 0.55rem;
+  font-size: 1.15rem;
+  font-weight: 650;
+}
+
+.work-item p {
+  margin: 0 0 1rem;
+  max-width: 48rem;
+  color: #e5e7eb;
 }
 
 .articles-list {

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Research · Martina Banchi</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="brand">
+        <img src="IMG_7564.jpg" alt="Portrait of Martina Banchi" class="brand-photo">
+        <div class="logo">Martina Banchi</div>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="research.html" class="active">Research</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page">
+    <h1>Research &amp; projects</h1>
+    <p class="lead">
+      Selected projects and scholarly work. You can open each PDF or repository directly from this page.
+    </p>
+
+    <section class="research-section">
+      <h2>Plasma physics</h2>
+      <div class="work-list">
+        <article class="work-item">
+          <p class="work-meta">Research · Aalto University</p>
+          <h3>Aalto Research</h3>
+          <p>
+            Research work carried out at Aalto University in the area of plasma physics.
+          </p>
+          <a class="btn primary" href="research/Aalto-Research.pdf" target="_blank" rel="noopener">Open PDF</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="research-section">
+      <h2>Experimental nuclear physics</h2>
+      <div class="work-list">
+        <article class="work-item">
+          <p class="work-meta">Advanced lab · Padova</p>
+          <h3>AN2000 Calibration</h3>
+          <p>
+            Laboratory report on the calibration of the AN2000 system (Padova advanced lab).
+          </p>
+          <a class="btn primary" href="research/AN2000-Calibration.pdf" target="_blank" rel="noopener">Open PDF</a>
+        </article>
+
+        <article class="work-item">
+          <p class="work-meta">BEAL · NucPhys</p>
+          <h3>Gamma spectroscopy</h3>
+          <a class="btn primary" href="research/gamma-spectroscopy.pdf" target="_blank" rel="noopener">Open PDF</a>
+        </article>
+
+        <article class="work-item">
+          <p class="work-meta">BEAL · NucPhys</p>
+          <h3>Alpha spectroscopy</h3>
+          <a class="btn primary" href="research/alpha-spectroscopy.pdf" target="_blank" rel="noopener">Open PDF</a>
+        </article>
+
+        <article class="work-item">
+          <p class="work-meta">BEAL · NucPhys</p>
+          <h3>Beta radiation spectroscopy</h3>
+          <a class="btn primary" href="research/beta-radiation-spectroscopy.pdf" target="_blank" rel="noopener">Open PDF</a>
+        </article>
+
+        <article class="work-item">
+          <p class="work-meta">BEAL · NucPhys</p>
+          <h3>Calibration of nuclear electronic chain</h3>
+          <a class="btn primary" href="research/calibration-nuclear-electronic-chain.pdf" target="_blank" rel="noopener">Open PDF</a>
+        </article>
+
+        <article class="work-item">
+          <p class="work-meta">BEAL · NucPhys</p>
+          <h3>Compass gamma spectroscopy</h3>
+          <a class="btn primary" href="research/compass-gamma-spectroscopy.pdf" target="_blank" rel="noopener">Open PDF</a>
+        </article>
+
+        <article class="work-item">
+          <p class="work-meta">BEAL · NucPhys</p>
+          <h3>Nuclear detectors signal</h3>
+          <a class="btn primary" href="research/nuclear-detectors-signal.pdf" target="_blank" rel="noopener">Open PDF</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="research-section">
+      <h2>Quantum computing</h2>
+      <div class="work-list">
+        <article class="work-item">
+          <p class="work-meta">Project · UPV · Valencia</p>
+          <h3>PPLN project</h3>
+          <p>
+            Project carried out during my stay at the Universitat Politècnica de València (UPV).
+          </p>
+          <a class="btn primary" href="research/PPLN-project.pdf" target="_blank" rel="noopener">Open PDF</a>
+        </article>
+
+        <article class="work-item">
+          <p class="work-meta">GitHub repository</p>
+          <h3>Mapping quantum circuits to modular architectures with QUBO</h3>
+          <p>
+            Code and materials for mapping quantum circuits onto modular architectures using QUBO formulations.
+          </p>
+          <a class="btn primary" href="https://github.com/martinabanchi/Mapping-quantum-circuits-to-modular-architectures-with-QUBO" target="_blank" rel="noopener">Open on GitHub</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Martina Banchi</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
