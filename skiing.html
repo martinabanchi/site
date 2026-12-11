@@ -41,8 +41,7 @@
       <figure class="video-card">
         <div class="video-frame">
           <video controls playsinline muted preload="metadata">
-            <source src="ski-2.mov" type="video/quicktime">
-            <source src="ski-2.mov" type="video/mp4">
+            <source src="ski-2.mp4" type="video/mp4">
             Your browser does not support the video tag.
           </video>
         </div>
@@ -59,6 +58,18 @@
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.querySelectorAll('video').forEach(function (video) {
+      function forceMute() {
+        video.muted = true;
+        video.volume = 0;
+      }
+
+      forceMute();
+      video.addEventListener('play', forceMute);
+      video.addEventListener('volumechange', forceMute);
+      video.addEventListener('loadedmetadata', forceMute);
+    });
   </script>
 </body>
 </html>
