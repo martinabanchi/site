@@ -471,29 +471,51 @@ input[type="range"] {
 
 .video-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.5rem;
   margin-top: 0.5rem;
+  align-items: start;
 }
 
 .video-card {
   margin: 0;
+  width: 100%;
 }
 
-.video-card video {
+.video-frame {
   width: 100%;
-  display: block;
+  aspect-ratio: 9 / 16;
+  max-height: 520px;
   border-radius: 0.75rem;
   border: 1px solid rgba(249, 250, 251, 0.18);
   background: #020617;
-  aspect-ratio: 16 / 9;
-  object-fit: contain;
+  overflow: hidden;
+}
+
+.video-frame video {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center;
 }
 
 .video-card figcaption {
   margin-top: 0.5rem;
-  font-size: 0.9rem;
-  color: #cbd5e1;
+  font-size: 0.95rem;
+  color: #e5e7eb;
+}
+
+@media (max-width: 700px) {
+  .video-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .video-frame {
+    max-height: 480px;
+    margin: 0 auto;
+    max-width: 360px;
+  }
 }
 
 .site-footer {
