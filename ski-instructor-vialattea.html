@@ -72,7 +72,7 @@
   </script>
 </head>
 
-<body>
+<body data-page="lessons">
 
   <!-- HEADER AND NAVIGATION -->
 
@@ -87,13 +87,20 @@
       </div>
 
       <nav class="main-nav">
-        <a href="index.html">Home</a>
-        <a href="research.html">Research</a>
-        <a href="skiing.html">Skiing</a>
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="research.html" data-i18n="nav.research">Research</a>
+        <a href="skiing.html" data-i18n="nav.skiing">Skiing</a>
         <a href="ski-instructor-vialattea.html"
            class="active"
-           aria-current="page">Ski lessons</a>
+           aria-current="page"
+           data-i18n="nav.lessons">Ski lessons</a>
       </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="it">IT</button>
+        <button type="button" data-lang="es">ES</button>
+      </div>
 
     </div>
   </header>
@@ -103,22 +110,22 @@
 
     <!-- INTRODUCTION -->
 
-    <h1>Private ski instructor in Vialattea</h1>
+    <h1 data-i18n="lessons.h1">Private ski instructor in Vialattea</h1>
 
-    <p class="lead">
+    <p class="lead" data-i18n="lessons.lead">
       Personalised private ski lessons with Martina Banchi,
       qualified alpine ski instructor and former international
       alpine ski racer.
     </p>
 
-    <p>
+    <p data-i18n="lessons.intro">
       Improve your technique, build confidence and discover
       the Vialattea ski area with lessons tailored to your
       individual level, goals and preferences.
     </p>
 
     <p>
-      <strong>
+      <strong data-i18n="lessons.summary">
         All skiing levels &middot;
         Hourly, half-day and full-day lessons &middot;
         English, Spanish and Italian
@@ -127,9 +134,11 @@
 
     <p>
       <a class="text-link"
+         id="whatsapp-book"
          href="https://wa.me/393404203429"
          target="_blank"
-         rel="noopener noreferrer">
+         rel="noopener noreferrer"
+         data-i18n="lessons.bookWa">
         Book your private ski lesson on WhatsApp
       </a>
     </p>
@@ -139,16 +148,16 @@
 
     <section class="text-block">
 
-      <h2>Personalised ski lessons for all levels</h2>
+      <h2 data-i18n="lessons.levelsTitle">Personalised ski lessons for all levels</h2>
 
-      <p>
+      <p data-i18n="lessons.levels1">
         Whether you are putting on skis for the first time,
         looking to improve your technique or aiming to refine
         your advanced skiing skills, I adapt each lesson to
         your individual ability, goals and learning pace.
       </p>
 
-      <p>
+      <p data-i18n="lessons.levels2">
         My teaching approach combines the technical knowledge
         gained throughout my competitive skiing career with
         professional ski instructor training, clear feedback
@@ -157,25 +166,25 @@
 
       <ul>
 
-        <li>
+        <li data-i18n="lessons.beginners" data-i18n-html>
           <strong>Beginners:</strong>
           Learn the fundamentals of skiing, develop balance
           and control, and build confidence on the slopes.
         </li>
 
-        <li>
+        <li data-i18n="lessons.intermediate" data-i18n-html>
           <strong>Intermediate skiers:</strong>
           Improve your parallel turns, skiing technique
           and confidence on different types of terrain.
         </li>
 
-        <li>
+        <li data-i18n="lessons.advanced" data-i18n-html>
           <strong>Advanced skiers:</strong>
           Refine your carving, precision, balance and
           overall skiing performance.
         </li>
 
-        <li>
+        <li data-i18n="lessons.coaching" data-i18n-html>
           <strong>Technical coaching:</strong>
           Develop your skills through targeted exercises
           and personalised feedback inspired by my
@@ -184,7 +193,7 @@
 
       </ul>
 
-      <p>
+      <p data-i18n="lessons.goal">
         My goal is to help you become a more confident,
         skilled and independent skier while making your
         time on the mountain enjoyable.
@@ -197,15 +206,15 @@
 
     <section class="text-block">
 
-      <h2>Choose your ski resort</h2>
+      <h2 data-i18n="lessons.resortTitle">Choose your ski resort</h2>
 
-      <p>
+      <p data-i18n="lessons.resort1">
         I offer private ski lessons across Vialattea,
         an international ski area connecting resorts
         in Italy and France.
       </p>
 
-      <p>
+      <p data-i18n="lessons.resort2">
         You can choose your preferred location according
         to where you are staying, your skiing ability
         and your holiday plans.
@@ -216,10 +225,10 @@
         <li><strong>Sestriere</strong></li>
         <li><strong>Sansicario</strong></li>
         <li><strong>Claviere</strong></li>
-        <li><strong>Montgen&egrave;vre</strong> (France)</li>
+        <li><strong>Montgen&egrave;vre</strong> <span data-i18n="lessons.france">(France)</span></li>
       </ul>
 
-      <p>
+      <p data-i18n="lessons.meeting">
         We can arrange a convenient meeting point in your
         chosen resort. During longer lessons, we can also
         explore different parts of the Vialattea ski area,
@@ -234,29 +243,29 @@
 
     <section class="text-block">
 
-      <h2>Flexible lesson duration</h2>
+      <h2 data-i18n="lessons.durationTitle">Flexible lesson duration</h2>
 
-      <p>
+      <p data-i18n="lessons.durationIntro">
         Choose the lesson duration that best suits your
         goals, preferences and holiday schedule.
       </p>
 
       <ul>
 
-        <li>
+        <li data-i18n="lessons.hourly" data-i18n-html>
           <strong>Hourly lessons:</strong>
           Personalised coaching focused on developing
           your skills and improving specific aspects
           of your skiing technique.
         </li>
 
-        <li>
+        <li data-i18n="lessons.half" data-i18n-html>
           <strong>Half-day lessons:</strong>
           More time to practise, develop your technique
           and explore different slopes at your own pace.
         </li>
 
-        <li>
+        <li data-i18n="lessons.full" data-i18n-html>
           <strong>Full-day lessons:</strong>
           Spend an entire day skiing together, combining
           personalised technical coaching with the
@@ -265,13 +274,13 @@
 
       </ul>
 
-      <p>
+      <p data-i18n="lessons.multiday">
         You can also arrange lessons over multiple days
         for a more progressive and consistent learning
         experience throughout your skiing holiday.
       </p>
 
-      <p>
+      <p data-i18n="lessons.tailored">
         Lesson duration and the daily programme can be
         tailored to your individual needs.
       </p>
@@ -283,19 +292,19 @@
 
     <section class="text-block">
 
-      <h2>Lessons in English, Spanish and Italian</h2>
+      <h2 data-i18n="lessons.langTitle">Lessons in English, Spanish and Italian</h2>
 
-      <p>
+      <p data-i18n="lessons.langIntro">
         Private ski lessons are available in:
       </p>
 
       <ul>
-        <li><strong>English</strong></li>
-        <li><strong>Spanish</strong></li>
-        <li><strong>Italian</strong></li>
+        <li><strong data-i18n="lessons.english">English</strong></li>
+        <li><strong data-i18n="lessons.spanish">Spanish</strong></li>
+        <li><strong data-i18n="lessons.italian">Italian</strong></li>
       </ul>
 
-      <p>
+      <p data-i18n="lessons.langNote">
         You can choose your preferred teaching language
         to ensure clear communication, effective feedback
         and a comfortable learning experience.
@@ -309,21 +318,21 @@
 
     <section class="text-block">
 
-      <h2>About me</h2>
+      <h2 data-i18n="lessons.aboutTitle">About me</h2>
 
-      <p>
+      <p data-i18n="lessons.about1">
         I am Martina Banchi, a qualified alpine ski instructor
         and former international alpine ski racer.
       </p>
 
-      <p>
+      <p data-i18n="lessons.about2" data-i18n-html>
         I completed my professional alpine ski instructor
         training through the
         <strong>Collegio Regionale Maestri di Sci del Veneto</strong>
         in Italy.
       </p>
 
-      <p>
+      <p data-i18n="lessons.about3">
         Throughout my competitive skiing career, I competed
         at national and international level, including
         European Cup races and the FISU World University Games.
@@ -332,7 +341,7 @@
         and the importance of adapting training to individual needs.
       </p>
 
-      <p>
+      <p data-i18n="lessons.about4">
         I now bring this experience to my ski lessons,
         combining my racing background with professional
         teaching methods to help skiers of all abilities
@@ -346,21 +355,21 @@
 
     <section class="text-block">
 
-      <h2>Alpine ski racing career &amp; achievements</h2>
+      <h2 data-i18n="lessons.careerTitle">Alpine ski racing career &amp; achievements</h2>
 
       <ul>
 
-        <li>
+        <li data-i18n="lessons.c1" data-i18n-html>
           <strong>183rd in the world in slalom</strong>
           &mdash; first FIS points list of the 2024/2025 season.
         </li>
 
-        <li>
+        <li data-i18n="lessons.c2" data-i18n-html>
           <strong>Four European Cup starts</strong>
           in slalom.
         </li>
 
-        <li>
+        <li data-i18n="lessons.c3" data-i18n-html>
           <strong>1st place at the Italian National University Games</strong>,
           January 2024.
           <a class="text-link"
@@ -371,18 +380,18 @@
           </a>.
         </li>
 
-        <li>
+        <li data-i18n="lessons.c4">
           Member of the Italian National Team
           &ldquo;Osservati&rdquo; group during the
           2020/2021 and 2023/2024 seasons.
         </li>
 
-        <li>
+        <li data-i18n="lessons.c5">
           Member of the Regional Alpine Ski Team
           from the 2020/2021 to the 2023/2024 season.
         </li>
 
-        <li>
+        <li data-i18n="lessons.c6" data-i18n-html>
           <strong>
             5th place in team parallel at the
             FISU World University Games
@@ -399,7 +408,7 @@
       </ul>
 
       <p>
-        <a class="text-link" href="skiing.html">
+        <a class="text-link" href="skiing.html" data-i18n="lessons.moreSki">
           Learn more about my alpine skiing career
         </a>.
       </p>
@@ -411,41 +420,41 @@
 
     <section class="text-block booking-section">
 
-      <h2>Availability &amp; booking</h2>
+      <h2 data-i18n="lessons.bookTitle">Availability &amp; booking</h2>
 
       <p>
-        <strong>Winter season 2026/2027</strong>
+        <strong data-i18n="lessons.season">Winter season 2026/2027</strong>
       </p>
 
-      <p>
+      <p data-i18n="lessons.available">
         I am available for private ski lessons during
         the following periods:
       </p>
 
       <ul>
-        <li>27th December 2026 &ndash; 12th January 2027</li>
-        <li>1st February 2027 &ndash; 6th February 2027</li>
+        <li data-i18n="lessons.period1">27th December 2026 &ndash; 12th January 2027</li>
+        <li data-i18n="lessons.period2">1st February 2027 &ndash; 6th February 2027</li>
       </ul>
 
-      <p>
+      <p data-i18n="lessons.contact">
         To book a lesson or enquire about prices and
         availability, please contact me directly.
       </p>
 
-      <p>
+      <p data-i18n="lessons.tell">
         When getting in touch, please let me know:
       </p>
 
       <ul>
-        <li>Your preferred date or dates</li>
-        <li>Your preferred ski resort</li>
-        <li>Your current skiing level</li>
-        <li>The number of participants</li>
-        <li>Your preferred lesson duration</li>
-        <li>Your preferred teaching language</li>
+        <li data-i18n="lessons.ask1">Your preferred date or dates</li>
+        <li data-i18n="lessons.ask2">Your preferred ski resort</li>
+        <li data-i18n="lessons.ask3">Your current skiing level</li>
+        <li data-i18n="lessons.ask4">The number of participants</li>
+        <li data-i18n="lessons.ask5">Your preferred lesson duration</li>
+        <li data-i18n="lessons.ask6">Your preferred teaching language</li>
       </ul>
 
-      <p>
+      <p data-i18n="lessons.arrange">
         We can then arrange a lesson tailored to your
         needs and skiing goals.
       </p>
@@ -453,6 +462,7 @@
       <p>
         <strong>WhatsApp:</strong>
         <a class="text-link"
+           id="whatsapp-number"
            href="https://wa.me/393404203429?text=Hi%20Martina%21%20I%20would%20like%20to%20enquire%20about%20private%20ski%20lessons%20in%20Vialattea."
            target="_blank"
            rel="noopener noreferrer">
@@ -468,7 +478,7 @@
         </a>
       </p>
 
-      <p>
+      <p data-i18n="lessons.closing">
         I look forward to seeing you on the slopes!
       </p>
 
@@ -485,6 +495,7 @@
     </div>
   </footer>
 
+  <script src="i18n.js"></script>
   <script>
     document.getElementById('year').textContent =
       new Date().getFullYear();

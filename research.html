@@ -6,7 +6,7 @@
   <title>Research · Martina Banchi</title>
   <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-page="research">
   <header class="site-header">
     <div class="container header-content">
       <div class="brand">
@@ -14,136 +14,141 @@
         <div class="logo">Martina Banchi</div>
       </div>
       <nav class="main-nav">
-        <a href="index.html">Home</a>
-        <a href="research.html" class="active">Research</a>
-        <a href="skiing.html">Skiing</a>
-        <a href="ski-instructor-sauze-doulx.html">Ski lessons</a>
+        <a href="index.html" data-i18n="nav.home">Home</a>
+        <a href="research.html" class="active" data-i18n="nav.research">Research</a>
+        <a href="skiing.html" data-i18n="nav.skiing">Skiing</a>
+        <a href="ski-instructor-vialattea.html" data-i18n="nav.lessons">Ski lessons</a>
       </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="it">IT</button>
+        <button type="button" data-lang="es">ES</button>
+      </div>
     </div>
   </header>
 
   <main class="container page">
-    <h1>Research &amp; projects</h1>
-    <p class="lead">
+    <h1 data-i18n="research.title">Research &amp; projects</h1>
+    <p class="lead" data-i18n="research.lead">
       Selected projects and scholarly work. You can open each PDF or repository directly from this page.
     </p>
 
     <section class="research-section">
-      <h2>Plasma physics</h2>
+      <h2 data-i18n="research.plasma">Plasma physics</h2>
       <div class="work-list">
         <article class="work-item">
-          <p class="work-meta">Research internship · Aalto University · FuseNet Scholarship</p>
-          <h3>Scrape-off layer physics &amp; synthetic Balmer-&alpha; diagnostics</h3>
-          <p>
+          <p class="work-meta" data-i18n="research.aaltoMeta">Research internship · Aalto University · FuseNet Scholarship</p>
+          <h3 data-i18n="research.aaltoTitle">Scrape-off layer physics &amp; synthetic Balmer-&alpha; diagnostics</h3>
+          <p data-i18n="research.aaltoText">
             Research on scrape-off layer (SOL) physics in magnetic confinement fusion under the supervision of Prof. Mathias Groth, supported by a FuseNet Scholarship. Used SOLPS-ITER simulations and developed a Python synthetic diagnostic to compute deuterium Balmer-&alpha; emissivity from KT2 photon emissivity coefficients, with line-of-sight integration for Low Field Side (LFS) emission validated against the Plasma Edge Synthetic Diagnostic Toolkit (PESDT).
           </p>
-          <a class="btn primary" href="research/Aalto-Research.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <a class="btn primary" href="research/Aalto-Research.pdf" target="_blank" rel="noopener" data-i18n="research.openPdf">Open PDF</a>
         </article>
       </div>
     </section>
 
     <section class="research-section">
-      <h2>Quantum computing</h2>
+      <h2 data-i18n="research.quantum">Quantum computing</h2>
       <div class="work-list">
         <article class="work-item">
-          <p class="work-meta">GitHub repository</p>
-          <h3>Mapping quantum circuits to modular architectures with QUBO</h3>
-          <p>
+          <p class="work-meta" data-i18n="research.githubMeta">GitHub repository</p>
+          <h3 data-i18n="research.quboTitle">Mapping quantum circuits to modular architectures with QUBO</h3>
+          <p data-i18n="research.quboText">
             Computational implementation of a Quadratic Unconstrained Binary Optimization (QUBO) formulation for mapping quantum circuits onto modular quantum architectures. Uses graph partitioning to divide circuits into subgraphs and optimize qubit allocation across processing cores, while minimizing costly inter-core communications.
           </p>
-          <a class="btn primary" href="https://github.com/martinabanchi/Mapping-quantum-circuits-to-modular-architectures-with-QUBO" target="_blank" rel="noopener">Open on GitHub</a>
+          <a class="btn primary" href="https://github.com/martinabanchi/Mapping-quantum-circuits-to-modular-architectures-with-QUBO" target="_blank" rel="noopener" data-i18n="research.openGithub">Open on GitHub</a>
         </article>
 
         <article class="work-item">
-          <p class="work-meta">Project · UPV · Valencia</p>
-          <h3>PPLN project</h3>
-          <p>
+          <p class="work-meta" data-i18n="research.pplnMeta">Project · UPV · Valencia</p>
+          <h3 data-i18n="research.pplnTitle">PPLN project</h3>
+          <p data-i18n="research.pplnText">
             Project carried out during my stay at the Universitat Politècnica de València (UPV).
           </p>
-          <a class="btn primary" href="research/PPLN-project.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <a class="btn primary" href="research/PPLN-project.pdf" target="_blank" rel="noopener" data-i18n="research.openPdf">Open PDF</a>
         </article>
       </div>
     </section>
 
     <section class="research-section">
-      <h2>Nanomaterials</h2>
+      <h2 data-i18n="research.nano">Nanomaterials</h2>
       <div class="work-list">
         <article class="work-item">
-          <p class="work-meta">Article · UPV · Valencia</p>
-          <h3>Synthesis and characterization of mesoporous silica MCM-41</h3>
-          <p>
+          <p class="work-meta" data-i18n="research.mcmMeta">Article · UPV · Valencia</p>
+          <h3 data-i18n="research.mcmTitle">Synthesis and characterization of mesoporous silica MCM-41</h3>
+          <p data-i18n="research.mcmText" data-i18n-html>
             Synthesis of MCM-41 mesoporous silica via TEOS hydrolysis under alkaline conditions with CTAB as structure-directing agent, followed by structural and surface characterization (XRD, N<sub>2</sub> adsorption, TGA, HR-TEM/STEM, EDXS, FT-IR, and &zeta; potential).
           </p>
-          <a class="btn primary" href="research/MCM-41-mesoporous-silica.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <a class="btn primary" href="research/MCM-41-mesoporous-silica.pdf" target="_blank" rel="noopener" data-i18n="research.openPdf">Open PDF</a>
         </article>
       </div>
     </section>
 
     <section class="research-section">
-      <h2>Experimental nuclear physics</h2>
+      <h2 data-i18n="research.experimental">Experimental nuclear physics</h2>
       <div class="work-list">
         <article class="work-item">
-          <p class="work-meta">Advanced lab · Laboratori Nazionali di Legnaro</p>
-          <h3>AN2000 Calibration</h3>
-          <p>
+          <p class="work-meta" data-i18n="research.anMeta">Advanced lab · Laboratori Nazionali di Legnaro</p>
+          <h3 data-i18n="research.anTitle">AN2000 Calibration</h3>
+          <p data-i18n="research.anText" data-i18n-html>
             Energy calibration of the AN2000 accelerator at Laboratori Nazionali di Legnaro using the <sup>27</sup>Al(p, &gamma;)<sup>28</sup>Si reaction.
           </p>
-          <a class="btn primary" href="research/AN2000-Calibration.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <a class="btn primary" href="research/AN2000-Calibration.pdf" target="_blank" rel="noopener" data-i18n="research.openPdf">Open PDF</a>
         </article>
       </div>
     </section>
 
     <section class="research-section">
-      <h2>Computational methods</h2>
+      <h2 data-i18n="research.computational">Computational methods</h2>
       <div class="work-list">
         <article class="work-item">
-          <p class="work-meta">Computational methods project</p>
-          <h3>Modeling a skier with the Duffing oscillator</h3>
-          <p>
+          <p class="work-meta" data-i18n="research.duffingMeta">Computational methods project</p>
+          <h3 data-i18n="research.duffingTitle">Modeling a skier with the Duffing oscillator</h3>
+          <p data-i18n="research.duffingText">
             A computational project in which a skier is modeled with the Duffing oscillator, a nonlinear dynamical system, to study the motion and how the model responds under different conditions.
           </p>
-          <a class="btn primary" href="research/Duffing-skier.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <a class="btn primary" href="research/Duffing-skier.pdf" target="_blank" rel="noopener" data-i18n="research.openPdf">Open PDF</a>
         </article>
       </div>
     </section>
 
     <section class="research-section">
-      <h2>Basic Experimental and Applied Laboratory</h2>
+      <h2 data-i18n="research.beal">Basic Experimental and Applied Laboratory</h2>
       <div class="work-list">
         <article class="work-item">
-          <p class="work-meta">Laboratory report</p>
-          <h3>Gamma spectroscopy</h3>
-          <a class="btn primary" href="research/gamma-spectroscopy.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <p class="work-meta" data-i18n="research.labReport">Laboratory report</p>
+          <h3 data-i18n="research.gamma">Gamma spectroscopy</h3>
+          <a class="btn primary" href="research/gamma-spectroscopy.pdf" target="_blank" rel="noopener" data-i18n="research.openPdf">Open PDF</a>
         </article>
 
         <article class="work-item">
-          <p class="work-meta">Laboratory report</p>
-          <h3>Alpha spectroscopy</h3>
-          <a class="btn primary" href="research/alpha-spectroscopy.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <p class="work-meta" data-i18n="research.labReport">Laboratory report</p>
+          <h3 data-i18n="research.alpha">Alpha spectroscopy</h3>
+          <a class="btn primary" href="research/alpha-spectroscopy.pdf" target="_blank" rel="noopener" data-i18n="research.openPdf">Open PDF</a>
         </article>
 
         <article class="work-item">
-          <p class="work-meta">Laboratory report</p>
-          <h3>Beta radiation spectroscopy</h3>
-          <a class="btn primary" href="research/beta-radiation-spectroscopy.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <p class="work-meta" data-i18n="research.labReport">Laboratory report</p>
+          <h3 data-i18n="research.beta">Beta radiation spectroscopy</h3>
+          <a class="btn primary" href="research/beta-radiation-spectroscopy.pdf" target="_blank" rel="noopener" data-i18n="research.openPdf">Open PDF</a>
         </article>
 
         <article class="work-item">
-          <p class="work-meta">Laboratory report</p>
-          <h3>Calibration of nuclear electronic chain</h3>
-          <a class="btn primary" href="research/calibration-nuclear-electronic-chain.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <p class="work-meta" data-i18n="research.labReport">Laboratory report</p>
+          <h3 data-i18n="research.chain">Calibration of nuclear electronic chain</h3>
+          <a class="btn primary" href="research/calibration-nuclear-electronic-chain.pdf" target="_blank" rel="noopener" data-i18n="research.openPdf">Open PDF</a>
         </article>
 
         <article class="work-item">
-          <p class="work-meta">Laboratory report</p>
-          <h3>Compass gamma spectroscopy</h3>
-          <a class="btn primary" href="research/compass-gamma-spectroscopy.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <p class="work-meta" data-i18n="research.labReport">Laboratory report</p>
+          <h3 data-i18n="research.compass">Compass gamma spectroscopy</h3>
+          <a class="btn primary" href="research/compass-gamma-spectroscopy.pdf" target="_blank" rel="noopener" data-i18n="research.openPdf">Open PDF</a>
         </article>
 
         <article class="work-item">
-          <p class="work-meta">Laboratory report</p>
-          <h3>Nuclear detectors signal</h3>
-          <a class="btn primary" href="research/nuclear-detectors-signal.pdf" target="_blank" rel="noopener">Open PDF</a>
+          <p class="work-meta" data-i18n="research.labReport">Laboratory report</p>
+          <h3 data-i18n="research.detectors">Nuclear detectors signal</h3>
+          <a class="btn primary" href="research/nuclear-detectors-signal.pdf" target="_blank" rel="noopener" data-i18n="research.openPdf">Open PDF</a>
         </article>
       </div>
     </section>
@@ -155,6 +160,7 @@
     </div>
   </footer>
 
+  <script src="i18n.js"></script>
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
