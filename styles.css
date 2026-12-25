@@ -66,6 +66,8 @@ a {
 
 .main-nav {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
   gap: 1.1rem;
   font-size: 0.9rem;
 }
@@ -230,6 +232,32 @@ a {
   margin: 0;
   max-width: 48rem;
   color: #e5e7eb;
+}
+
+.text-link {
+  color: #93c5fd;
+}
+
+.booking-section {
+  margin-top: 0.5rem;
+  padding: 1.2rem 1.3rem 0.4rem;
+  border: 1px solid rgba(249, 250, 251, 0.14);
+  border-radius: 0.9rem;
+}
+
+.results-section {
+  margin: 1.5rem 0 2rem;
+}
+
+.results-list {
+  margin: 0.6rem 0 0;
+  padding-left: 1.2rem;
+  max-width: 48rem;
+  color: #e5e7eb;
+}
+
+.results-list li {
+  margin-bottom: 0.45rem;
 }
 
 .lead {
